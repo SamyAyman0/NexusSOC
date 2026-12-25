@@ -30,3 +30,13 @@
 - **TheHive SOAR:** `http://localhost:9000`
 - **Cortex Analyzers:** `http://localhost:9001`
 - **Grafana SOC Overview:** `http://localhost:3000`
+
+
+
+
+## License
+
+© 2026 Samy Ayman. All Rights Reserved.
+
+This project is publicly visible for **viewing and evaluation purposes only**. Unauthorized copying, modification, redistribution, or reuse of any part of this repository is prohibited without explicit written permission.
+
